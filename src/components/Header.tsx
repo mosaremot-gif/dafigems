@@ -8,14 +8,12 @@ interface NavItem {
 export default function Header(): React.JSX.Element {
   const [mobileMenuOpen, setMobileMenuOpen] = useState<boolean>(false);
 
-  // Clean, necessary navigation links with anchor targets matching section IDs
+  // Clean, focused navigation links matching your actual sections
   const navItems: NavItem[] = [
     { name: "Home", href: "#home" },
     { name: "About Us", href: "#about" },
     { name: "Operations", href: "#operations" },
     { name: "ESG", href: "#esg" },
-    { name: "Investor Relations", href: "#investors" },
-    { name: "News", href: "#news" },
     { name: "Contact", href: "#contact" },
   ];
 
@@ -43,7 +41,7 @@ export default function Header(): React.JSX.Element {
           <img
             src="logo.jpg"
             alt="Dafi Gems Mining Limited Logo"
-            className="w-10 h-10 sm:w-12 sm:h-12 object-contain"
+            className="w-10 h-10 sm:w-12 sm:h-12 object-contain rounded-lg border border-[#C5A059]/30"
           />
           <div className="flex flex-col">
             <span className="text-white font-extrabold tracking-wider text-sm sm:text-base leading-none">

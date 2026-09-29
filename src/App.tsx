@@ -5,6 +5,8 @@ import Operations from "./components/Operations";
 import "./App.css";
 import AboutUs from "./components/AboutUs";
 import ESG from "./components/ESG";
+import ContactCTA from "./components/ContactCTA";
+import Footer from "./components/Footer";
 
 function App(): React.JSX.Element {
   return (
@@ -14,6 +16,8 @@ function App(): React.JSX.Element {
       <AboutUs />
       <Operations />
       <ESG />
+      <ContactCTA />
+      <Footer />
     </div>
   );
 }

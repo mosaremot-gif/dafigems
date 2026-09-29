@@ -9,7 +9,7 @@ export default function ESG(): React.JSX.Element {
       title: "Environmental Stewardship",
       description:
         "We integrate environmental responsibility into mining activities through land rehabilitation, responsible water management, controlled disturbance, and progressive restoration.",
-      image: "/images/esg/environment.jpg",
+      image: "/images/about/environment.jpg",
       icon: (
         <svg
           className="w-6 h-6 text-[#C5A059]"
@@ -32,7 +32,7 @@ export default function ESG(): React.JSX.Element {
       title: "People & Community",
       description:
         "We seek to create meaningful opportunities for local communities through employment, skills development, local participation, and responsible engagement with our host communities.",
-      image: "/images/esg/community.jpg",
+      image: "/images/about/community.jpg",
       icon: (
         <svg
           className="w-6 h-6 text-[#C5A059]"
@@ -55,7 +55,7 @@ export default function ESG(): React.JSX.Element {
       title: "Safety & Responsible Operations",
       description:
         "Safety is fundamental to our mining operations. We promote disciplined working practices, appropriate equipment standards, risk awareness, and a culture where people are expected to work safely.",
-      image: "/images/esg/safety.jpg",
+      image: "/images/about/safety.jpg",
       icon: (
         <svg
           className="w-6 h-6 text-[#C5A059]"
@@ -84,7 +84,7 @@ export default function ESG(): React.JSX.Element {
       title: "Integrity & Governance",
       description:
         "We conduct our business with accountability, transparency, regulatory compliance, responsible sourcing practices, and respect for the laws governing the mining sector.",
-      image: "/images/esg/governance.jpg",
+      image: "/images/about/governance.jpg",
       icon: (
         <svg
           className="w-6 h-6 text-[#C5A059]"
@@ -143,7 +143,7 @@ export default function ESG(): React.JSX.Element {
 
         <div className="relative h-[360px] sm:h-[460px] lg:h-[520px] rounded-2xl overflow-hidden border border-[#C5A059]/30 shadow-2xl group">
           <img
-            src="/images/esg/mining-environment.jpg"
+            src="/images/about/mining-environment.jpg"
             alt="Responsible mining operations in Zambia"
             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
           />

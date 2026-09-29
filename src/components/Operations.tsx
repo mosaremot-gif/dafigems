@@ -20,7 +20,7 @@ export default function Operations(): React.JSX.Element {
       title: "Geological Exploration & Resource Survey",
       description:
         "We identify and evaluate mineralized zones through geological mapping, field sampling, resource assessment, and systematic exploration designed to establish commercially viable mineral deposits.",
-      image: "/images/operations/exploration.jpg",
+      image: "/images/about/exploration.jpg",
       icon: (
         <svg
           className="w-6 h-6 text-[#C5A059]"
@@ -43,7 +43,7 @@ export default function Operations(): React.JSX.Element {
       title: "Mining & Excavation",
       description:
         "Our mining operations focus on responsible extraction, earthmoving, pit development, ore handling, and efficient recovery of mineral-bearing material using appropriate heavy mining equipment.",
-      image: "/images/operations/mining.jpg",
+      image: "/images/about/mining.jpg",
       icon: (
         <svg
           className="w-6 h-6 text-[#C5A059]"
@@ -66,7 +66,7 @@ export default function Operations(): React.JSX.Element {
       title: "Mineral Processing & Gold Recovery",
       description:
         "We process mineral-bearing material through controlled recovery and concentration methods designed to separate valuable minerals, improve recovery rates, and prepare recovered gold for further refining.",
-      image: "/images/operations/processing.jpg",
+      image: "/images/about/processing.jpg",
       icon: (
         <svg
           className="w-6 h-6 text-[#C5A059]"
@@ -88,19 +88,19 @@ export default function Operations(): React.JSX.Element {
   const galleryData: GalleryItem[] = [
     {
       title: "Gold Bullion",
-      image: "/images/gallery/gold-bullion.jpg",
+      image: "/images/about/gold-bullion.jpg",
     },
     {
       title: "Alluvial Gold",
-      image: "/images/gallery/alluvial-gold.jpg",
+      image: "/images/about/alluvial-gold.jpg",
     },
     {
       title: "Heavy Mining Equipment",
-      image: "/images/gallery/heavy-equipment.jpg",
+      image: "/images/about/heavy-equipment.jpg",
     },
     {
       title: "Open-Pit Mining",
-      image: "/images/gallery/open-pit-mining.jpg",
+      image: "/images/about/open-pit-mining.jpg",
     },
   ];
 

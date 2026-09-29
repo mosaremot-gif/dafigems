@@ -28,7 +28,7 @@ export default function Hero(): React.JSX.Element {
 
         {/* Description Paragraph */}
         <p className="mt-5 text-gray-200 text-xs sm:text-base md:text-lg max-w-2xl font-normal leading-relaxed px-4">
-          Harnessing the wealth of Gabon's natural resources with environmental
+          Harnessing the wealth of Zambia's natural resources with environmental
           stewardship, technological innovation, and sustainable practices
         </p>
 

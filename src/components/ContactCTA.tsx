@@ -1,4 +1,4 @@
-import React from 'react';
+import React from "react";
 
 export default function ContactCTA(): React.JSX.Element {
   return (
@@ -15,7 +15,6 @@ export default function ContactCTA(): React.JSX.Element {
 
       <div className="relative mx-auto max-w-5xl">
         <div className="group relative overflow-hidden rounded-2xl border border-[#C5A059]/40 bg-gradient-to-br from-[#181B20] via-[#1C1914] to-[#15171A] p-8 text-center shadow-[0_25px_80px_rgba(0,0,0,0.45)] sm:p-14 lg:p-16">
-
           {/* Premium Border Highlight */}
           <div className="pointer-events-none absolute inset-0 rounded-2xl ring-1 ring-inset ring-white/[0.025]" />
 
@@ -52,10 +51,10 @@ export default function ContactCTA(): React.JSX.Element {
             </h2>
 
             <p className="mx-auto mt-6 max-w-2xl text-sm leading-7 text-gray-300 sm:text-[15px]">
-              Whether you are an investor seeking ethical mineral
-              partnerships, a buyer sourcing high-purity gemstones, or an
-              industry stakeholder exploring responsible resource extraction,
-              our team is ready to connect.
+              Whether you are an investor seeking ethical mineral partnerships,
+              a buyer sourcing high-purity gemstones, or an industry stakeholder
+              exploring responsible resource extraction, our team is ready to
+              connect.
             </p>
           </div>
 
@@ -68,7 +67,6 @@ export default function ContactCTA(): React.JSX.Element {
 
           {/* Contact Details */}
           <div className="relative mx-auto grid w-full max-w-3xl gap-3 sm:grid-cols-2">
-
             {/* Email */}
             <a
               href="mailto:info@dafigems.com"
@@ -197,7 +195,7 @@ export default function ContactCTA(): React.JSX.Element {
           </div>
 
           {/* Company Identity */}
-          <div className="relative mt-8 rounded-xl border border-white/[0.06] bg-white/[0.02] px-5 py-5">
+          <div className="relative mt-8 rounded-xl border border-white/[0.08] bg-white/[0.025] px-5 py-5">
             <div className="flex flex-col items-center justify-center gap-2 sm:flex-row sm:gap-4">
               <span className="text-sm font-extrabold uppercase tracking-[0.12em] text-white">
                 Dafi Gems Mining Limited
@@ -205,20 +203,22 @@ export default function ContactCTA(): React.JSX.Element {
 
               <span className="hidden h-1 w-1 rounded-full bg-[#C5A059] sm:block" />
 
-              <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#C5A059]">
+              <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#D8B978]">
                 Precious &amp; Semi-Precious Gemstone Mining &amp; Export
               </span>
 
               <span className="hidden h-1 w-1 rounded-full bg-[#C5A059] sm:block" />
 
-              <span className="text-[10px] font-bold tracking-[0.15em] text-gray-500">
+              <span className="text-[10px] font-bold tracking-[0.15em] text-[#C5A059]">
                 EST. 2021
               </span>
             </div>
 
-            <div className="mt-3 flex flex-col items-center justify-center gap-1 text-[9px] uppercase tracking-[0.16em] text-gray-600 sm:flex-row sm:gap-4">
+            <div className="mt-3 flex flex-col items-center justify-center gap-1 text-[9px] uppercase tracking-[0.16em] text-gray-400 sm:flex-row sm:gap-4">
               <span>Registration No: 120210018509</span>
-              <span className="hidden text-[#C5A059]/40 sm:block">•</span>
+
+              <span className="hidden text-[#C5A059]/70 sm:block">•</span>
+
               <span>Serial No: 1179356</span>
             </div>
           </div>
@@ -265,7 +265,6 @@ export default function ContactCTA(): React.JSX.Element {
                   d="M3 5a2 2 0 012-2h2.28a2 2 0 011.94 1.515L10 7a2 2 0 01-.55 1.89l-1.27 1.27a16 16 0 006.66 6.66l1.27-1.27A2 2 0 0118 15l2.485.78A2 2 0 0122 17.72V20a2 2 0 01-2 2C10.059 22 2 13.941 2 4a2 2 0 011-1.732"
                 />
               </svg>
-
               Call +260 969 304 359
             </a>
           </div>
@@ -290,4 +289,3 @@ export default function ContactCTA(): React.JSX.Element {
     </section>
   );
 }
-

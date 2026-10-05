@@ -14,6 +14,7 @@ export default function Header(): React.JSX.Element {
     { name: "About Us", href: "#about" },
     { name: "Operations", href: "#operations" },
     { name: "ESG", href: "#esg" },
+    { name: "Partnerships", href: "#broker" },
     { name: "Contact", href: "#contact" },
   ];
 

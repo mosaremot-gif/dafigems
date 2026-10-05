@@ -81,6 +81,15 @@ export default function Footer(): React.JSX.Element {
                   <span>Contact Inquiry</span>
                 </a>
               </li>
+              <li>
+                <a
+                  href="#broker"
+                  className="text-gray-300 hover:text-[#C5A059] transition-colors flex items-center space-x-2.5"
+                >
+                  <span className="text-[#C5A059] font-bold">›</span>
+                  <span>Partner with us</span>
+                </a>
+              </li>
             </ul>
           </div>
 

@@ -274,7 +274,7 @@ export default function ESG(): React.JSX.Element {
                 onClick={() => setModalOpen(true)}
                 className="shrink-0 bg-[#C5A059] hover:bg-[#b08c48] text-black font-bold uppercase tracking-wider px-7 py-3.5 rounded-sm text-xs transition-all duration-300 hover:shadow-lg hover:shadow-[#C5A059]/20"
               >
-                Our ESG Framework
+                View Our ESG Framework
               </button>
             </div>
           </div>
@@ -287,108 +287,168 @@ export default function ESG(): React.JSX.Element {
 
       {modalOpen && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/85 backdrop-blur-sm"
+          className="fixed inset-0 z-50 bg-black/85 backdrop-blur-sm"
           onClick={() => setModalOpen(false)}
         >
-          <div
-            className="bg-[#181B20] border border-[#C5A059]/40 rounded-2xl max-w-2xl w-full shadow-2xl relative overflow-hidden"
-            onClick={(e) => e.stopPropagation()}
-          >
-            {/* Modal Header */}
-            <div className="relative h-40 sm:h-48 overflow-hidden">
-              <img
-                src="/images/esg/mining-environment.jpg"
-                alt="Responsible mining"
-                className="w-full h-full object-cover"
-              />
+          <div className="flex h-full w-full items-start justify-center overflow-y-auto p-4 sm:p-6 lg:p-10">
+            <div
+              className="relative my-auto flex max-h-[calc(100vh-2rem)] w-full max-w-2xl flex-col overflow-hidden border border-[#C5A059]/30 bg-[#181B20] shadow-[0_25px_80px_rgba(0,0,0,0.55)] sm:max-h-[calc(100vh-3rem)] lg:max-h-[calc(100vh-5rem)]"
+              onClick={(e) => e.stopPropagation()}
+            >
+              {/* =====================================================
+            HEADER IMAGE
+        ====================================================== */}
+              <div className="relative h-44 shrink-0 overflow-hidden sm:h-52">
+                <img
+                  src="/images/about/mining-environment.jpg"
+                  alt="Responsible mining"
+                  className="h-full w-full object-cover"
+                />
 
-              <div className="absolute inset-0 bg-gradient-to-t from-[#181B20] to-black/20" />
+                {/* Image treatment */}
+                <div className="absolute inset-0 bg-gradient-to-t from-[#181B20] via-[#181B20]/45 to-black/20" />
 
-              <button
-                onClick={() => setModalOpen(false)}
-                aria-label="Close ESG framework"
-                className="absolute top-4 right-4 w-9 h-9 flex items-center justify-center text-gray-300 hover:text-white bg-black/60 hover:bg-black/80 rounded-full border border-white/10 transition-colors"
-              >
-                <svg
-                  className="w-5 h-5"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
+                {/* Subtle gold glow */}
+                <div className="absolute bottom-0 left-0 h-24 w-2/3 bg-[#C5A059]/10 blur-3xl" />
+
+                {/* Close */}
+                <button
+                  onClick={() => setModalOpen(false)}
+                  aria-label="Close ESG framework"
+                  className="absolute right-5 top-5 flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-black/50 text-gray-300 backdrop-blur-md transition-all hover:border-[#C5A059]/50 hover:bg-black/70 hover:text-white"
                 >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth="2"
-                    d="M6 18L18 6M6 6l12 12"
-                  />
-                </svg>
-              </button>
+                  <svg
+                    className="h-5 w-5"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth="2"
+                      d="M6 18L18 6M6 6l12 12"
+                    />
+                  </svg>
+                </button>
 
-              <div className="absolute bottom-5 left-6 sm:left-8">
-                <span className="text-[#C5A059] text-[10px] font-bold uppercase tracking-[0.2em]">
-                  Sustainability Framework
-                </span>
+                {/* Header text */}
+                <div className="absolute bottom-6 left-6 right-6 sm:left-8 sm:right-8">
+                  <div className="mb-2 flex items-center gap-3">
+                    <span className="h-px w-8 bg-[#C5A059]" />
 
-                <h3 className="mt-1 text-xl sm:text-2xl font-bold text-white uppercase">
-                  ESG Commitment
-                </h3>
-              </div>
-            </div>
-
-            {/* Modal Content */}
-            <div className="p-6 sm:p-8">
-              <div className="space-y-5 text-xs sm:text-sm text-gray-300 leading-relaxed">
-                <p>
-                  Dafi Gems Mining Limited is committed to integrating
-                  environmental, social and governance considerations into our
-                  mining activities and business decisions.
-                </p>
-
-                <div className="space-y-4">
-                  <div className="border-l-2 border-[#C5A059] pl-4">
-                    <h4 className="text-white font-bold uppercase text-xs tracking-wide">
-                      Environmental Responsibility
-                    </h4>
-
-                    <p className="mt-1 text-gray-400">
-                      Progressive land rehabilitation, responsible resource use,
-                      environmental monitoring and reduction of unnecessary
-                      disturbance.
-                    </p>
+                    <span className="text-[9px] font-bold uppercase tracking-[0.3em] text-[#C5A059]">
+                      Sustainability Framework
+                    </span>
                   </div>
 
-                  <div className="border-l-2 border-[#C5A059] pl-4">
-                    <h4 className="text-white font-bold uppercase text-xs tracking-wide">
-                      Social Responsibility
-                    </h4>
-
-                    <p className="mt-1 text-gray-400">
-                      Local employment, skills development, community engagement
-                      and respect for the people living around our operating
-                      areas.
-                    </p>
-                  </div>
-
-                  <div className="border-l-2 border-[#C5A059] pl-4">
-                    <h4 className="text-white font-bold uppercase text-xs tracking-wide">
-                      Governance & Integrity
-                    </h4>
-
-                    <p className="mt-1 text-gray-400">
-                      Transparent business practices, regulatory compliance,
-                      responsible sourcing and accountability throughout our
-                      operations.
-                    </p>
-                  </div>
+                  <h3 className="text-2xl font-extrabold uppercase tracking-tight text-white sm:text-3xl">
+                    ESG Commitment
+                  </h3>
                 </div>
               </div>
 
-              <button
-                onClick={() => setModalOpen(false)}
-                className="w-full mt-7 bg-[#C5A059] hover:bg-[#b08c48] text-black font-bold uppercase tracking-wider py-3.5 rounded-xl text-xs transition-colors"
-              >
-                Close Framework
-              </button>
+              {/* =====================================================
+            SCROLLABLE CONTENT
+        ====================================================== */}
+              <div className="min-h-0 flex-1 overflow-y-auto">
+                <div className="p-6 sm:p-8 lg:p-10">
+                  {/* Intro */}
+                  <div className="max-w-xl">
+                    <p className="text-sm leading-7 text-gray-300 sm:text-base sm:leading-8">
+                      Dafi Gems Mining Limited is committed to integrating
+                      environmental, social and governance considerations into
+                      our mining activities and business decisions.
+                    </p>
+                  </div>
+
+                  {/* Divider */}
+                  <div className="my-8 h-px bg-[#C5A059]/10" />
+
+                  {/* ESG pillars */}
+                  <div className="space-y-5">
+                    {/* Environmental */}
+                    <div className="group border border-white/[0.06] bg-[#131619] p-5 transition-colors hover:border-[#C5A059]/20 sm:p-6">
+                      <div className="flex items-start gap-5">
+                        <div className="flex h-9 w-9 shrink-0 items-center justify-center border border-[#C5A059]/30 text-[10px] font-bold tracking-widest text-[#C5A059]">
+                          01
+                        </div>
+
+                        <div>
+                          <h4 className="text-xs font-extrabold uppercase tracking-[0.12em] text-white">
+                            Environmental Responsibility
+                          </h4>
+
+                          <p className="mt-3 text-sm leading-7 text-gray-500">
+                            Progressive land rehabilitation, responsible
+                            resource use, environmental monitoring and reduction
+                            of unnecessary disturbance.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* Social */}
+                    <div className="group border border-white/[0.06] bg-[#131619] p-5 transition-colors hover:border-[#C5A059]/20 sm:p-6">
+                      <div className="flex items-start gap-5">
+                        <div className="flex h-9 w-9 shrink-0 items-center justify-center border border-[#C5A059]/30 text-[10px] font-bold tracking-widest text-[#C5A059]">
+                          02
+                        </div>
+
+                        <div>
+                          <h4 className="text-xs font-extrabold uppercase tracking-[0.12em] text-white">
+                            Social Responsibility
+                          </h4>
+
+                          <p className="mt-3 text-sm leading-7 text-gray-500">
+                            Local employment, skills development, community
+                            engagement and respect for the people living around
+                            our operating areas.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* Governance */}
+                    <div className="group border border-white/[0.06] bg-[#131619] p-5 transition-colors hover:border-[#C5A059]/20 sm:p-6">
+                      <div className="flex items-start gap-5">
+                        <div className="flex h-9 w-9 shrink-0 items-center justify-center border border-[#C5A059]/30 text-[10px] font-bold tracking-widest text-[#C5A059]">
+                          03
+                        </div>
+
+                        <div>
+                          <h4 className="text-xs font-extrabold uppercase tracking-[0.12em] text-white">
+                            Governance & Integrity
+                          </h4>
+
+                          <p className="mt-3 text-sm leading-7 text-gray-500">
+                            Transparent business practices, regulatory
+                            compliance, responsible sourcing and accountability
+                            throughout our operations.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Closing statement */}
+                  <div className="mt-8 border-l border-[#C5A059]/50 pl-5">
+                    <p className="text-xs leading-6 text-gray-600">
+                      Our approach is intended to support responsible mineral
+                      development while creating lasting value for our
+                      stakeholders and surrounding communities.
+                    </p>
+                  </div>
+
+                  {/* Close */}
+                  <button
+                    onClick={() => setModalOpen(false)}
+                    className="mt-8 w-full bg-[#C5A059] px-6 py-4 text-xs font-extrabold uppercase tracking-[0.16em] text-black transition-all hover:bg-[#D1AD69] hover:shadow-[0_12px_30px_rgba(197,160,89,0.15)]"
+                  >
+                    Close Framework
+                  </button>
+                </div>
+              </div>
             </div>
           </div>
         </div>

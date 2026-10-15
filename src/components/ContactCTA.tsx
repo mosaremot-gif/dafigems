@@ -100,7 +100,7 @@ export default function ContactCTA(): React.JSX.Element {
             </a>
 
             {/* Phone */}
-            <a
+            {/* <a
               href="tel:+260969304359"
               className="group/contact flex items-center gap-4 rounded-xl border border-[#C5A059]/20 bg-[#101215]/80 p-4 text-left transition-all duration-300 hover:border-[#C5A059]/50 hover:bg-[#15181C]"
             >
@@ -129,7 +129,7 @@ export default function ContactCTA(): React.JSX.Element {
                   +260 969 304 359
                 </span>
               </div>
-            </a>
+            </a> */}
 
             {/* Head Office */}
             <div className="flex items-start gap-4 rounded-xl border border-[#C5A059]/20 bg-[#101215]/80 p-4 text-left transition-all duration-300 hover:border-[#C5A059]/40">
@@ -248,7 +248,7 @@ export default function ContactCTA(): React.JSX.Element {
               <span className="absolute inset-0 -translate-x-full bg-white/20 transition-transform duration-500 group-hover/button:translate-x-full" />
             </a>
 
-            <a
+            {/* <a
               href="tel:+260969304359"
               className="flex w-full items-center justify-center gap-2 rounded-lg border border-[#C5A059]/30 bg-transparent px-8 py-3.5 text-xs font-bold uppercase tracking-[0.14em] text-white transition-all duration-300 hover:border-[#C5A059] hover:bg-[#C5A059]/5 sm:w-auto"
             >
@@ -266,7 +266,7 @@ export default function ContactCTA(): React.JSX.Element {
                 />
               </svg>
               Call +260 969 304 359
-            </a>
+            </a> */}
           </div>
 
           {/* Website + Confidentiality */}

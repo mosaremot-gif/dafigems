@@ -110,7 +110,7 @@ export default function Footer(): React.JSX.Element {
                   info@dafigems.com
                 </a>
               </div>
-              <div>
+              {/* <div>
                 <span className="text-[#f3e5c8] uppercase block text-[10px] tracking-wider font-bold mb-1">
                   Telephone
                 </span>
@@ -120,7 +120,7 @@ export default function Footer(): React.JSX.Element {
                 >
                   +260 969 304 359
                 </a>
-              </div>
+              </div> */}
               <div>
                 <span className="text-[#f3e5c8] uppercase block text-[10px] tracking-wider font-bold mb-1">
                   Head Office

@@ -100,8 +100,8 @@ export default function ContactCTA(): React.JSX.Element {
             </a>
 
             {/* Phone */}
-            {/* <a
-              href="tel:+260969304359"
+            <a
+              href="tel:+260972286056"
               className="group/contact flex items-center gap-4 rounded-xl border border-[#C5A059]/20 bg-[#101215]/80 p-4 text-left transition-all duration-300 hover:border-[#C5A059]/50 hover:bg-[#15181C]"
             >
               <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-[#C5A059]/30 bg-[#20242A] text-[#C5A059]">
@@ -126,10 +126,10 @@ export default function ContactCTA(): React.JSX.Element {
                 </span>
 
                 <span className="text-sm font-bold text-white transition-colors group-hover/contact:text-[#C5A059]">
-                  +260 969 304 359
+                  +260 972 286 056
                 </span>
               </div>
-            </a> */}
+            </a> 
 
             {/* Head Office */}
             <div className="flex items-start gap-4 rounded-xl border border-[#C5A059]/20 bg-[#101215]/80 p-4 text-left transition-all duration-300 hover:border-[#C5A059]/40">
